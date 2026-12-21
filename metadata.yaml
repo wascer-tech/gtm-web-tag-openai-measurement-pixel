@@ -1,6 +1,8 @@
 homepage: "https://wascer.com"
 documentation: "https://github.com/wascer-tech/gtm-web-tag-openai-measurement-pixel"
 versions:
+  - sha: 978d5a9341f98930e4e11f1a662c1a9548f58228
+    changeNotes: Wascer icon at 96 x 96.
   - sha: 6395393199040b873ca4b26db4d55381f3f9032c
     changeNotes: Initial release.
 categories:
